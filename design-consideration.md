@@ -6,8 +6,8 @@ My model is only for yr 14+ children. I think age 14 is the best for try martial
 
 # Requirement
   - The handle = Handle is like a 3/1 of a blade length. And i looking to add a some bump to it so it look like it have a some grip to the handle.
-  - The scabbard = for the scabbard i still bui
-  - The blade 
+  - The scabbard = for the scabbard i'm going to make it like a katana shape.
+  - The blade = the blade is the hard part to build and i add some details shapes in side of the blade.
 
 # Implication
 ## Aesthetics
