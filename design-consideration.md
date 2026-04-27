@@ -10,8 +10,12 @@ My model is only for yr 14+ children. I think age 14 is the best for try martial
   - The blade = the blade is the hard part to build and i add some details shapes in side of the blade.
 
 # Implication
+
 ## Aesthetics
+  - My model is made up with metal and with some aluminium . And i like to add some colours to my model to make it more attractive to the people who watching it.
 
 ## Intellectual Property
+
+  - When I’m making my model, I have to think about intellectual property, which means respecting other people’s ideas and designs. I make sure I don’t copy someone else’s work, use their logos, or copy how something looks or works without permission. Instead, I try to create my own original design and give credit if I use ideas from others. This way, I respect other people’s work and also protect my own ideas.
 
 
