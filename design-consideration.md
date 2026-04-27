@@ -10,6 +10,7 @@ My model is only for yr 14+ children. I think age 14 is the best for try martial
   - The blade = the blade is the hard part to build and i add some details shapes in side of the blade.
 
 # Implication
+  - When I’m making a sword model, I think about the implications of my design. I make sure it is safe, practical, and not too expensive to make. I also keep it original and appropriate for a school project.
 
 ## Aesthetics
   - My model is made up with metal and with some aluminium . And i like to add some colours to my model to make it more attractive to the people who watching it.
